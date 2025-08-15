@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Ghalia Sweet</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <!-- Slick CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.min.css"/>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="logoContent">
+    <img src="logo.jpeg" alt="alt" />
+    <h1 class="logoName">Ghalia Sweet</h1>
+  </div>
+  <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="products.html" class="active">Product</a>
+    <a href="#contact">Contact</a>
+    <a href ="login.html " class="active">Login</a>
+  </nav>
+  <div class="icon">
+    <i class="fas fa-search" id="search"></i>
+    <i class="fas fa-bars" id="menu-bar"></i>
+    <i class="fas fa-shopping-cart"></i>
+
+  </div>
+  <div class="search">
+    <input type="search" placeholder="Search..." />
+  </div>
+    
+    
+</header>
+
+    <!-- Slider -->
+    <section class="home" id="home">
+        <div class="homeContent">
+           <h2>Sweet Moments Baked with Love and Tenderness</h2>
+<p>
+    Welcome to Ghalia Sweet
+    where every cake is made with heartfelt care. From creamy cheesecakes and rich date towers to fragrant coconut delights and homemade cookies, each bite brings a warm story of love, tradition, and sweetness.
+</p>
+<div class="home-btn">
+    <a href="products.html"><button>Let’s Try It !</button></a>
+</div>
+
+        </div>
+
+        <div class="slider_container">
+            <div class="item"><div class="img-box"><img src="images/pro4.jpeg" alt="Ghalia Sweet Cake"></div></div>
+            <div class="item"><div class="img-box"><img src="images/pro1.jpeg" alt="Ghalia Sweet Cake"></div></div>
+            <div class="item"><div class="img-box"><img src="images/pro2.jpeg" alt="Ghalia Sweet Cake"></div></div>
+            <div class="item"><div class="img-box"><img src="images/pro3.jpeg" alt="Ghalia Sweet Cake"></div></div>
+            <div class="item"><div class="img-box"><img src="images/pro5.jpeg" alt="Ghalia Sweet Cake"></div></div>
+        </div>
+        
+        
+        <section class="best">
+  <a href="products.html" class="best-item">
+    <img src="images/pro8.jpg" alt="Best Product 1" />
+  </a>
+  <a href="products.html" class="best-item">
+    <img src="images/pro14.jpg" alt="Best Product 2" />
+  </a>
+</section>
+
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- Slick JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"></script>
+    <!-- Custom JS -->
+    <script>
+        $(document).ready(function(){
+            $('.slider_container').slick({
+                slidesToShow: 3,
+                slidesToScroll: 1,
+                autoplay: true,
+                autoplaySpeed: 2000,
+                dots: true,
+                arrows: true,
+                responsive: [
+                    {
+                        breakpoint: 768,
+                        settings: {
+                            slidesToShow: 1
+                        }
+                    }
+                ]
+            });
+        });
+    </script>
+</body>
+</html>
